@@ -1,4 +1,4 @@
-## Hello, I'm Prudence Alex 👋
+## Hello, I'm Kiwi👋
 
 **Aspiring Cloud/DevOps Engineer** · AWS · Terraform · Kubernetes · CI/CD
 
